@@ -1,3 +1,4 @@
+// Steam curls off the mug like a tiny white flag of surrender.
 // Serves the packet's one-line review into the entry file, still steaming.
 import fs from "node:fs";
 import path from "node:path";
